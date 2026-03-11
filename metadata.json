@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Cálculo de UPS",
+  "description": "Herramienta educativa para calcular la capacidad necesaria de un UPS basada en el consumo en Watts y el factor de potencia.",
+  "requestFramePermissions": []
+}
